@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>HexMate</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/HexMate/Core/*.cs" />
+    <EmbeddedResource Include="../src/HexMate/Assets/Catalog.json" LogicalName="HexMate.Assets.Catalog.json" />
+  </ItemGroup>
+</Project>

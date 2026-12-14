@@ -1,0 +1,49 @@
+HexMate · offline desktop checks
+PASS first start and SQLite
+PASS all icons load locally
+PASS nine page renders
+PASS eight action dialogs
+PASS overlay construction and dismissal
+PASS confirm updates both views
+PASS persistence
+PASS undo
+PASS history
+PASS rule release
+PASS rollback
+PASS invalid update rejected
+PASS local KIWI sample
+PASS mode guard
+PASS no history in AI payload
+PASS DPAPI
+PASS reset
+PASS select hero by alias from empty state
+PASS three picker dialogs and pinyin
+PASS actual card button and gear
+PASS prioritize sheen activation
+PASS record purchase
+PASS undo purchase
+PASS selected-item correction
+PASS owned pair still needs two items
+PASS owned pair activated by equipment
+PASS sale restores gate warning
+PASS archived match
+Chinese OCR True
+Fixture 0 expected 1996,1048,1113 hidden -1  got 1996-文字:升级耀光 [0.97] / 1048-图文一致:珠光护手 [0.98] / 1113-图文一致:老练狙神 [0.98] 155.8 ms
+图标与中文 OCR 交叉核对
+PASS fixture 0
+Fixture 1 expected 1152,1018,1361 hidden -1  got 1152-图文一致:钢化你心 [0.98] / 1018-文字:巨像的勇气 [0.99] / 1361-图文一致:艾卡西亚的陷落 [0.98] 112.0 ms
+图标与中文 OCR 交叉核对
+PASS fixture 1
+Fixture 2 expected 1048,1113,1320 hidden 1  got 1048-图文一致:珠光护手 [0.96] / 0-待确认: [] / 1320-文字:升级收集者 [0.97] 126.8 ms
+图标与中文 OCR 交叉核对
+PASS fixture 2
+PASS no guess on blank
+Fixture 3 expected 1077,1320,1048 hidden -1  got 1077-文字:灵魂虹吸 [1.00] / 1320-文字:升级收集者 [1.00] / 1048-文字:珠光护手 [1.00] 61.7 ms
+图标与中文 OCR 交叉核对
+PASS fixture 3
+MATRIX 2560  correct=243, pending=0, wrong=0, complete=81/81, candidates=243, iconOnly=78, iconOnlyWrong=0, median=140.4 P95=158.6 ms
+NEGATIVE 2560 empty=24 false positives=0
+MATRIX 3840  correct=243, pending=0, wrong=0, complete=81/81, candidates=243, iconOnly=77, iconOnlyWrong=0, median=100.8 P95=112.6 ms
+NEGATIVE 3840 empty=24 false positives=0
+JPEG correct=253/255, wrong=0, pending=2, blanks=24, falsePositives=0, fullScreens=91/93, aligned=240, P95=81.6ms
+END

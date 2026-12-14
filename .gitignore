@@ -1,0 +1,12 @@
+.work/
+.vs/
+.idea/
+**/bin/
+**/obj/
+*.user
+*.pdb
+__pycache__/
+dist/
+artifacts/
+*.sqlite*
+*.db*
